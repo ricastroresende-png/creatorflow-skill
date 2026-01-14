@@ -1,0 +1,33 @@
+{
+  "name": "@creatorflow/dump-do",
+  "version": "1.0.0",
+  "description": "Transformar dump mental em decisão mínima e segura",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "dumpdo": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "node dist/test.js",
+    "cli": "node dist/cli.js"
+  },
+  "keywords": [
+    "productivity",
+    "decision-making",
+    "cognitive-load",
+    "mental-dump",
+    "prioritization",
+    "gtd"
+  ],
+  "author": "CreatorFlow.ai",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
